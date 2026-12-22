@@ -24,7 +24,7 @@ import { parseExcludedPaths } from './reviewablePaths.mjs';
 import { parseAutoReview } from './autoReview.mjs';
 import { evaluate } from './reviewGate.mjs';
 
-const REPO = process.env['GITHUB_REPOSITORY'] ?? 'dharlabs/occasio';
+const REPO = process.env['GITHUB_REPOSITORY'] ?? 'daharalabs/occasio';
 const pr = process.argv[2];
 if (pr === undefined) {
   console.error('usage: node tools/review/check-reviewed.mjs <pr-number>');

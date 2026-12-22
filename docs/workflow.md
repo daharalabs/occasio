@@ -247,8 +247,8 @@ If you delete first, check the child is still open rather than assuming it retar
 | `web-build` | Metro and platform-split mistakes                      |
 
 `visual` and `web-build` currently pass without doing real work — their scripts arrive with
-[#5](https://github.com/dharlabs/occasio/issues/5) and
-[#4](https://github.com/dharlabs/occasio/issues/4). Until then, treat their green ticks as
+[#5](https://github.com/daharalabs/occasio/issues/5) and
+[#4](https://github.com/daharalabs/occasio/issues/4). Until then, treat their green ticks as
 meaning nothing.
 
 ## Keeping the pins current
@@ -306,7 +306,7 @@ Paste that digest into `ci.yml`'s `image:`, update the version named in the comm
 and run `npm run test:visual` before pushing. `--save-exact` is not optional: the version is
 pinned without a range precisely so `npm ci` cannot float the client away from the container.
 
-[#106]: https://github.com/dharlabs/occasio/pull/106
+[#106]: https://github.com/daharalabs/occasio/pull/106
 
 ## Releases
 
@@ -333,7 +333,7 @@ not feature completeness.
 
 ## The board
 
-[Occasio Roadmap](https://github.com/orgs/dharlabs/projects/1) holds every issue. Sixteen epics
+[Occasio Roadmap](https://github.com/orgs/daharalabs/projects/1) holds every issue. Sixteen epics
 group the work; each epic issue carries a checklist of its children and lives in the milestone
 that ships it.
 
