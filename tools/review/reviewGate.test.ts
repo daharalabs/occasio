@@ -15,7 +15,7 @@ import { evaluate } from './reviewGate.mjs';
  * refusal.
  */
 
-const REPO = 'dharlabs/occasio';
+const REPO = 'daharalabs/occasio';
 const PR = '1';
 const BOT = 'coderabbitai[bot]';
 

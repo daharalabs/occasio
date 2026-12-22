@@ -58,6 +58,6 @@ explaining why it is not needed, or a question to the maintainer if it exposes a
 than a defect. Silence is not one of the options. Dependent work is stacked: branch off the PR
 below it and target that branch as the base.
 
-Pick something to work on from the [roadmap board](https://github.com/orgs/dharlabs/projects/1).
+Pick something to work on from the [roadmap board](https://github.com/orgs/daharalabs/projects/1).
 Issues are scoped so `size:M` is about a day. The full process, including how releases are cut,
 is in [docs/workflow.md](docs/workflow.md).
